@@ -12,6 +12,10 @@ The project demonstrates an end-to-end machine learning workflow, including data
 
 ---
 
+<img src="Images/UserInterface.jpeg" width="900">
+<img src="Images/DataAnalytics.jpeg" width="900">
+<img src="Images/DataAnalytics2.jpeg" width="900">
+
 ## Features
 
 - Fine-tuned DistilBERT model for multi-label text classification
