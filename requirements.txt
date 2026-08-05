@@ -1,0 +1,13 @@
+torch
+transformers
+datasets
+accelerate
+scikit-learn
+evaluate
+shap
+streamlit
+pandas
+numpy
+plotly
+pytest
+matplotlib

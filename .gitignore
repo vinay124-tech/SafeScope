@@ -1,0 +1,4 @@
+model/safescope-distilbert/
+*.db
+__pycache__/
+.venv/
