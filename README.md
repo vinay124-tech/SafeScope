@@ -172,22 +172,6 @@ streamlit run app.py
 
 ---
 
-## Screenshots
-
-### Home Dashboard
-
-> *(Add screenshot here)*
-
-### Analytics Dashboard
-
-> *(Add screenshot here)*
-
-### Model Information
-
-> *(Add screenshot here)*
-
----
-
 ## Key Highlights
 
 - End-to-end NLP application
