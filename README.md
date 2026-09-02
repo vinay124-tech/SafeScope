@@ -40,6 +40,10 @@ The model predicts the probability of the following categories:
 - Threats
 - Hate Speech
 - Harassment
+- spam
+- sexual_content
+- self_harm
+- misinformation_extremism
 
 ---
 
